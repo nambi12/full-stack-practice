@@ -1,0 +1,61 @@
+/* Style the whole page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef5f5;
+    color: #24384a;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* My introduction */
+header {
+    background-color: #16435c;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 5px solid #f5b94e;
+}
+
+h1 {
+    margin: 0;
+}
+
+/* Use the same style for all four sections */
+section {
+    background-color: white;
+    width: 90%;
+    max-width: 720px;
+    box-sizing: border-box;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #086961;
+    margin: 0;
+}
+
+p {
+    margin: 8px 0;
+}
+
+ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+a {
+    color: #075d99;
+    overflow-wrap: anywhere;
+}
+
+a:hover {
+    color: #a44308;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
